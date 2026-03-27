@@ -3,23 +3,38 @@
 <head>
     <title>Experience - Jessica</title>
     <link rel="stylesheet" href="style.css">
-       <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
 <body>
+      <div class="logo-jc">JC</div>
 
-<nav>
-    <div class="logo">JC</div>
+<!-- MENU BUTTON -->
+<div class="menu-btn" onclick="openMenu()">
+    <i class="fas fa-bars"></i>
+</div>
+
+<!-- OVERLAY SIDEBAR -->
+<div class="overlay" id="overlay" onclick="closeMenu()"></div>
+
+<!-- SIDEBAR (NO ICON) -->
+<div class="sidebar" id="sidebar">
+    <div class="close-btn" onclick="closeMenu()">&times;</div>
+
     <ul>
         <li><a href="index.html">Home</a></li>
         <li><a href="about.html">About</a></li>
         <li><a href="projects.html">Projects</a></li>
+    <li><a href="paper.html">Paper</a></li>
         <li><a href="experience.html" class="active">Experience</a></li>
         <li><a href="education.html">Education</a></li>
         <li><a href="certificate.html">Certificate</a></li>
         <li><a href="contact.html">Contact</a></li>
     </ul>
-</nav>
+</div>
 
+<!-- CONTENT -->
 <div class="container">
     <h2 class="section-title fade-up">Experience</h2>
 
@@ -29,7 +44,7 @@
         <div class="timeline-item left fade-left">
             <div class="timeline-content">
                 <h3>Microlearnable</h3>
-             <p class="timeline-date">2023 – Present</p>
+                <p class="timeline-date">2023 – Present</p>
                 <p><em>App Development · Dart Programming</em></p>
                 <p>
                     Took an app development course covering design, development, and deployment 
@@ -43,7 +58,7 @@
         <div class="timeline-item right fade-right">
             <div class="timeline-content">
                 <h3>IT Design Sprint</h3>
-              <p class="timeline-date">July 2026</strong></p>
+                <p class="timeline-date">July 2026</p>
                 <p><em>Participant</em></p>
                 <p>
                     Participated in an IT Design Sprint program to enhance problem-solving, 
@@ -56,7 +71,7 @@
         <div class="timeline-item left fade-left">
             <div class="timeline-content">
                 <h3>NGET – UNESCO</h3>
-             <p class="timeline-date">November 2024</strong></p>
+                <p class="timeline-date">November 2024</p>
                 <p><em>Participant</em></p>
                 <p>
                     Entrepreneurial participation in UNESCO’s NGET program, focusing on 
@@ -69,7 +84,7 @@
         <div class="timeline-item right fade-right">
             <div class="timeline-content">
                 <h3>Laravel Web Project</h3>
-                 <p class="timeline-date">Aug 2022 – Apr 2023</strong></p>
+                <p class="timeline-date">Aug 2022 – Apr 2023</p>
                 <p><em>Web Development</em></p>
                 <p>
                     Developed responsive Laravel web applications using MVC architecture, 
@@ -82,7 +97,7 @@
         <div class="timeline-item left fade-left">
             <div class="timeline-content">
                 <h3>Internship – Kecamatan Semarang Barat</h3>
-            <p class="timeline-date">Jul 2021 – Jul 2022</strong></p>
+                <p class="timeline-date">Jul 2021 – Jul 2022</p>
                 <p><em>Administrative & IT Support</em></p>
                 <p>
                     Gained work experience in administrative management, document processing, 
@@ -97,15 +112,16 @@
 <footer>
     2026 Jessica Christiana
 </footer>
-<!-- Floating Contact Button -->
+
+<!-- FLOATING CONTACT -->
 <div class="floating-contact" onclick="openContact()">
     <i class="fas fa-paper-plane"></i>
 </div>
 
-<!-- Overlay -->
+<!-- CONTACT OVERLAY -->
 <div class="contact-overlay" id="contactOverlay" onclick="closeContact()"></div>
 
-<!-- Contact Modal -->
+<!-- CONTACT MODAL -->
 <div class="contact-modal" id="contactModal">
     
     <div class="modal-header">
@@ -147,34 +163,31 @@
             </div>
         </div>
 
-        <div class="contact-card">
-            <i class="fab fa-github"></i>
-            <div>
-                <small>GitHub</small>
-                <p>
-                    <a href="https://github.com/jessicachristiana-26" target="_blank">
-                        github.com/jessicachristiana-26
-                    </a>
-                </p>
-            </div>
-        </div>
-
-        <div class="contact-card">
-            <i class="fab fa-linkedin"></i>
-            <div>
-                <small>LinkedIn</small>
-                <p>
-                    <a href="https://www.linkedin.com/in/jessica-christiana-8678b6375/" target="_blank">
-                        Jessica Christiana
-                    </a>
-                </p>
-            </div>
-        </div>
+    
 
     </div>
 </div>
 
+<!-- SCRIPT -->
 <script>
+/* ===== SIDEBAR ===== */
+const sidebar = document.getElementById("sidebar");
+const overlay = document.getElementById("overlay");
+const container = document.querySelector(".container");
+
+function openMenu(){
+    sidebar.classList.add("active");
+    overlay.classList.add("active");
+    container.classList.add("shift");
+}
+
+function closeMenu(){
+    sidebar.classList.remove("active");
+    overlay.classList.remove("active");
+    container.classList.remove("shift");
+}
+
+/* ===== CONTACT MODAL ===== */
 function openContact() {
     document.getElementById("contactModal").classList.add("active");
     document.getElementById("contactOverlay").classList.add("active");
@@ -185,5 +198,6 @@ function closeContact() {
     document.getElementById("contactOverlay").classList.remove("active");
 }
 </script>
+
 </body>
 </html>

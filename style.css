@@ -162,11 +162,32 @@ nav ul li a.active {
 /* ===== BADGE ===== */
 
 .welcome-badge {
-    background: #ffe4ef;
-    color: #ff4f8b;
-    padding: 6px 15px;
-    border-radius: 20px;
-    font-size: 14px;
+    display: inline-block;
+    margin-bottom: 18px;
+    padding: 8px 16px;
+
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+
+    color: #b892ff; /* ungu soft */
+
+    background: rgba(184, 146, 255, 0.08); /* subtle */
+    border: 1px solid rgba(184, 146, 255, 0.25);
+
+    border-radius: 50px;
+
+    backdrop-filter: blur(6px);
+
+    transition: all 0.25s ease;
+}
+
+/* hover elegant (ga lebay) */
+.welcome-badge:hover {
+    color: #ffffff;
+    border-color: #b892ff;
+    background: rgba(184, 146, 255, 0.15);
 }
 
 
@@ -238,6 +259,8 @@ nav ul li a.active {
     font-weight: 500;
     color: white;
     transition: 0.3s ease;
+
+    
 }
 
 .github {
@@ -289,10 +312,23 @@ nav ul li a.active {
 }
 
 .section-title {
-    font-size: 28px;
-    margin-bottom: 25px;
-    color: #ff4f8b;
+    text-align: center;
+    font-size: 38px;
+    font-weight: 700;
+    margin-bottom: 15px;
+    background: linear-gradient(45deg, #ff4f8b, #ff85c1);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
 }
+.contact-desc {
+    text-align: center;
+    color: #777;
+    max-width: 500px;
+    margin: 0 auto 40px;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
 
 /* ================= GRID ================= */
 
@@ -321,15 +357,15 @@ nav ul li a.active {
 /* ================= CONTACT WIDGET ================= */
 
 .contact-widget {
+    background: #fff;
+    padding: 30px;
+    border-radius: 20px;
     max-width: 500px;
-    margin: 40px 0;
-    padding: 35px;
-    background: linear-gradient(145deg, #ffffff, #fff0f6);
-    border-radius: 25px;
-    box-shadow: 0 15px 35px rgba(255, 79, 139, 0.08);
-    border: 1px solid #f3d6e4;
-    transition: 0.3s ease;
+    margin: auto;
+    box-shadow: 0 10px 25px rgba(255, 79, 139, 0.15);
+    border: 1px solid #ffe4ef;
 }
+
 
 .contact-widget:hover {
     transform: translateY(-6px);
@@ -337,14 +373,21 @@ nav ul li a.active {
 }
 
 .contact-widget h3 {
-    margin-top: 0;
+    text-align: center;
     margin-bottom: 25px;
-    font-size: 20px;
     color: #ff4f8b;
 }
 
 .contact-item {
     margin-bottom: 20px;
+    padding: 12px 15px;
+    border-radius: 12px;
+    background: #fff5f9;
+    transition: 0.3s;
+}
+
+.contact-item:hover {
+    background: #ffe4ef;
 }
 
 .contact-item:last-child {
@@ -658,28 +701,6 @@ footer {
     transform: translateY(-3px);
 }
 
-/* ================= MODAL ================= */
-
-.modal {
-    display: none;
-    position: fixed;
-    inset: 0;
-    background: rgba(0, 0, 0, 0.4);
-    backdrop-filter: blur(5px);
-    justify-content: center;
-    align-items: center;
-    z-index: 1000;
-}
-
-.modal-content {
-    background: white;
-    padding: 30px;
-    width: 90%;
-    max-width: 400px;
-    border-radius: 20px;
-    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
-    animation: fadeIn 0.3s ease;
-}
 
 .close-btn {
     float: right;
@@ -844,7 +865,9 @@ form button:hover {
     max-width: 900px;
     margin: auto;
     padding-top: 40px;
+    margin-top: 40px; /* geser ke bawah */
 }
+
 
 .about-title {
     font-size: 42px;
@@ -899,7 +922,7 @@ form button:hover {
 .container {
     max-width: 1000px; /* sedikit diperkecil */
     margin: 0 auto;
-    padding: 0 20px;
+     padding:  10px 30px;
 }
 
 /* Title */
@@ -1168,9 +1191,7 @@ form button:hover {
 }
 
 
-/* ===============================
-   RESPONSIVE (HP BALIK 1 KOLOM)
-================================= */
+
 @media (max-width: 600px) {
     .contact-modal {
         width: 95%;
@@ -1181,3 +1202,196 @@ form button:hover {
         grid-template-columns: 1fr; /* balik 1 kolom di HP */
     }
 } 
+
+/* ================= SIDEBAR MENU ================= */
+
+/* tombol ☰ */
+.menu-btn {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    font-size: 24px;
+    cursor: pointer;
+    z-index: 1001;
+    color: #333;
+}
+
+/* sidebar utama */
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: -260px;
+    width: 260px;
+    height: 100%;
+
+    /* 💜 ungu base */
+    background: linear-gradient(180deg, #121212, #1c1433);
+
+    padding: 20px;
+    transition: 0.3s ease;
+    z-index: 1002;
+
+    box-shadow: 3px 0 15px rgba(0,0,0,0.3);
+}
+
+/* kalau dibuka */
+.sidebar.active {
+    left: 0;
+}
+
+/* tombol close */
+.sidebar .close-btn {
+    font-size: 28px;
+    color: white;
+    cursor: pointer;
+    text-align: right;
+}
+
+/* list */
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 30px;
+}
+
+/* item */
+.sidebar ul li {
+    margin: 18px 0;
+}
+
+/* link */
+.sidebar ul li a {
+    color: #ddd;
+    text-decoration: none;
+    font-size: 15px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 12px;
+    border-radius: 10px;
+    transition: all 0.25s ease;
+}
+
+
+.sidebar ul li a:hover {
+    color: #ffffff;
+    background: linear-gradient(90deg, #ff4f8b, #ffc0cb);
+    box-shadow: 0 4px 12px rgba(255, 79, 139, 0.4);
+}
+
+.sidebar ul li a.active {
+    color: #ffffff;
+    background: linear-gradient(90deg, #ff4f8b, #ffd6e0);
+    box-shadow: 0 4px 15px rgba(255, 79, 139, 0.5);
+    font-weight: 500;
+}
+
+/* overlay */
+.overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.4);
+    display: none;
+    z-index: 1000;
+}
+
+.overlay.active {
+    display: block;
+}
+
+/* geser konten */
+.container.shift {
+    transform: translateX(200px);
+    transition: 0.3s ease;
+}
+
+/* ================= SOCIAL SCHOLAR ================= */
+
+.social-btn.scholar {
+    background: #1a1a1a;
+    border: 1px solid #444;
+
+    position: relative;
+    top: 10px;
+
+    transition: 0.25s ease;
+}
+
+.social-btn.scholar:hover {
+    border-color: #ff4f8b;
+}
+
+.cer{
+    font-size: 40px; /* lebih kecil */
+    color: #ff4f8b;
+    margin-bottom: 12px;
+}
+
+
+.certificate-card {
+    background: #fff;
+    border-radius: 18px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(255, 79, 139, 0.15);
+    transition: all 0.3s ease;
+    border: 1px solid #ffe4ef;
+}
+
+.certificate-card:hover {
+    transform: translateY(-8px) scale(1.02);
+    box-shadow: 0 12px 25px rgba(255, 79, 139, 0.25);
+}
+.certificate-card img {
+    width: 100%;
+    border-radius: 12px;
+    margin-bottom: 10px;
+}
+.reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: 0.6s ease;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.logo-jc {
+    position: fixed;
+    top: 20px;
+    right: 25px;
+
+    font-size: 26px;
+    font-weight: 800;
+    letter-spacing: 4px;
+
+    /* gradient text */
+    background: linear-gradient(45deg, #ff4f8b, #ff85c1, #ff4f8b);
+    background-size: 200% auto;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    /* glow */
+    text-shadow: 0 0 12px rgba(255, 79, 139, 0.4);
+
+    z-index: 1000;
+    cursor: pointer;
+
+    transition: 0.4s ease;
+}
+.logo-jc {
+    animation: shine 4s linear infinite;
+}
+
+@keyframes shine {
+    0% { background-position: 0% center; }
+    100% { background-position: 200% center; }
+}
+.logo-jc:hover {
+    transform: scale(1.08) rotate(-2deg);
+    text-shadow: 
+        0 0 20px rgba(255, 79, 139, 0.7),
+        0 0 40px rgba(255, 79, 139, 0.4);
+}

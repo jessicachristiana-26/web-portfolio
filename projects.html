@@ -3,22 +3,34 @@
 <head>
     <title>Projects - Jessica</title>
     <link rel="stylesheet" href="style.css">
-       <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
 <body>
+      <div class="logo-jc">JC</div>
 
-<nav>
-    <div class="logo">JC</div>
+<!-- MENU BUTTON -->
+<div class="menu-btn" onclick="openMenu()">
+    <i class="fas fa-bars"></i>
+</div>
+
+<!-- OVERLAY SIDEBAR -->
+<div class="overlay" id="overlay" onclick="closeMenu()"></div>
+
+<!-- SIDEBAR -->
+<div class="sidebar" id="sidebar">
+    <div class="close-btn" onclick="closeMenu()">&times;</div>
+
     <ul>
         <li><a href="index.html">Home</a></li>
         <li><a href="about.html">About</a></li>
         <li><a href="projects.html" class="active">Projects</a></li>
+        <li><a href="paper.html">Paper</a></li>
         <li><a href="experience.html">Experience</a></li>
         <li><a href="education.html">Education</a></li>
         <li><a href="certificate.html">Certificate</a></li>
         <li><a href="contact.html">Contact</a></li>
     </ul>
-</nav>
+</div>
 
 <div class="container projects-section">
 
@@ -36,49 +48,49 @@
             <h3>Jessica Portfolio</h3>
             <p>Personal portfolio website showcasing projects and experience.</p>
             <div class="tags"><span>HTML</span><span>CSS</span></div>
-            <a href="https://github.com/jessicachristiana-26/jessica-portofolio" target="_blank">View on GitHub →</a>
+            <a href="https://github.com/jessicachristiana-26/jessica-portofolio" target="_blank">View on GitHub -></a>
         </div>
 
         <div class="project-card">
             <h3>MyApp Flutter</h3>
             <p>Flutter mobile application experiment with UI layout and navigation.</p>
             <div class="tags"><span>Dart</span></div>
-            <a href="https://github.com/jessicachristiana-26/myapp-flutter" target="_blank">View on GitHub →</a>
+            <a href="https://github.com/jessicachristiana-26/myapp-flutter" target="_blank">View on GitHub -></a>
         </div>
 
         <div class="project-card">
             <h3>Birthday Website</h3>
             <p>Responsive birthday greeting website with interactive elements.</p>
             <div class="tags"><span>HTML</span></div>
-            <a href="https://github.com/jessicachristiana-26/birthday" target="_blank">View on GitHub →</a>
+            <a href="https://github.com/jessicachristiana-26/birthday" target="_blank">View on GitHub -></a>
         </div>
 
         <div class="project-card">
             <h3>KRS Flutter Week 3</h3>
             <p>Course registration form simulation using Flutter.</p>
             <div class="tags"><span>C++</span></div>
-            <a href="https://github.com/jessicachristiana-26/krs-flutter-week3_0420230009_jessica" target="_blank">View on GitHub →</a>
+            <a href="https://github.com/jessicachristiana-26/krs-flutter-week3_0420230009_jessica" target="_blank">View on GitHub -></a>
         </div>
 
         <div class="project-card">
             <h3>Login With Captcha</h3>
             <p>Secure login authentication system with captcha validation.</p>
             <div class="tags"><span>Java</span></div>
-            <a href="https://github.com/jessicachristiana-26/Login-with-captcha" target="_blank">View on GitHub →</a>
+            <a href="https://github.com/jessicachristiana-26/Login-with-captcha" target="_blank">View on GitHub -></a>
         </div>
 
         <div class="project-card">
             <h3>KRS Flutter Week 4</h3>
             <p>Advanced Flutter assignment for course registration system.</p>
             <div class="tags"><span>C++</span></div>
-            <a href="https://github.com/jessicachristiana-26/krs-flutter-week4_0420230009_jessica" target="_blank">View on GitHub →</a>
+            <a href="https://github.com/jessicachristiana-26/krs-flutter-week4_0420230009_jessica" target="_blank">View on GitHub -></a>
         </div>
 
         <div class="project-card">
             <h3>Login Java</h3>
             <p>Java-based login application demonstrating validation logic.</p>
             <div class="tags"><span>HTML</span></div>
-            <a href="https://github.com/jessicachristiana-26/login-java" target="_blank">View on GitHub →</a>
+            <a href="https://github.com/jessicachristiana-26/login-java" target="_blank">View on GitHub -></a>
         </div>
 
     </div>
@@ -91,14 +103,14 @@
             <h3>Final Exam</h3>
             <p>Java-based final examination project.</p>
             <div class="tags"><span>Java</span></div>
-            <a href="https://github.com/jessicachristiana-26/final-exam" target="_blank">View on GitHub →</a>
+            <a href="https://github.com/jessicachristiana-26/final-exam" target="_blank">View on GitHub -></a>
         </div>
 
         <div class="project-card">
             <h3>Fake News Detection</h3>
             <p>Python project for detecting fake news using basic ML techniques.</p>
             <div class="tags"><span>Python</span></div>
-            <a href="https://github.com/jessicachristiana-26/fake-news" target="_blank">View on GitHub →</a>
+            <a href="https://github.com/jessicachristiana-26/fake-news" target="_blank">View on GitHub -></a>
         </div>
 
     </div>
@@ -111,7 +123,7 @@
             <h3>Spring Boot Apotek</h3>
             <p>Pharmacy management system built with Spring Boot.</p>
             <div class="tags"><span>Java</span></div>
-            <a href="https://github.com/jessicachristiana-26/spring-boot-apotek" target="_blank">View on GitHub →</a>
+            <a href="https://github.com/jessicachristiana-26/spring-boot-apotek" target="_blank">View on GitHub -></a>
         </div>
 
     </div>
@@ -124,42 +136,42 @@
             <h3>Text Checker</h3>
             <p>Python-based text validation and checking tool.</p>
             <div class="tags"><span>Python</span></div>
-            <a href="https://github.com/jessicachristiana-26/Text-Checker" target="_blank">View on GitHub →</a>
+            <a href="https://github.com/jessicachristiana-26/Text-Checker" target="_blank">View on GitHub -></a>
         </div>
 
         <div class="project-card">
             <h3>Project Flutter</h3>
             <p>Mobile application project built using Flutter framework.</p>
             <div class="tags"><span>Dart</span></div>
-            <a href="https://github.com/jessicachristiana-26/Project-Flutter" target="_blank">View on GitHub →</a>
+            <a href="https://github.com/jessicachristiana-26/Project-Flutter" target="_blank">View on GitHub -></a>
         </div>
 
         <div class="project-card">
             <h3>Belajar Next.js</h3>
             <p>Learning project exploring Next.js and modern frontend concepts.</p>
             <div class="tags"><span>TypeScript</span></div>
-            <a href="https://github.com/jessicachristiana-26/belajar-nextjs" target="_blank">View on GitHub →</a>
+            <a href="https://github.com/jessicachristiana-26/belajar-nextjs" target="_blank">View on GitHub -></a>
         </div>
 
         <div class="project-card">
             <h3>SQL Apotek</h3>
             <p>Database design and SQL implementation for pharmacy system.</p>
             <div class="tags"><span>SQL</span></div>
-            <a href="https://github.com/jessicachristiana-26/SQL-apotek" target="_blank">View on GitHub →</a>
+            <a href="https://github.com/jessicachristiana-26/SQL-apotek" target="_blank">View on GitHub -></a>
         </div>
 
         <div class="project-card">
             <h3>Review JavaScript</h3>
             <p>Collection of JavaScript review exercises and mini projects.</p>
             <div class="tags"><span>JavaScript</span></div>
-            <a href="https://github.com/jessicachristiana-26/Review-Java-Script" target="_blank">View on GitHub →</a>
+            <a href="https://github.com/jessicachristiana-26/Review-Java-Script" target="_blank">View on GitHub -></a>
         </div>
 
         <div class="project-card">
             <h3>Spring Boot Jessica</h3>
             <p>Spring Boot backend project for academic tasks.</p>
             <div class="tags"><span>Java</span></div>
-            <a href="https://github.com/jessicachristiana-26/spring-boot-jessica" target="_blank">View on GitHub →</a>
+            <a href="https://github.com/jessicachristiana-26/spring-boot-jessica" target="_blank">View on GitHub -></a>
         </div>
 
     </div>
@@ -172,14 +184,14 @@
             <h3>Web Service</h3>
             <p>Backend web service implementation using PHP.</p>
             <div class="tags"><span>PHP</span></div>
-            <a href="https://github.com/jessicachristiana-26/Web-Service-" target="_blank">View on GitHub →</a>
+            <a href="https://github.com/jessicachristiana-26/Web-Service-" target="_blank">View on GitHub -></a>
         </div>
 
         <div class="project-card">
             <h3>Laravel Laragon</h3>
             <p>Laravel-based web application running on Laragon.</p>
             <div class="tags"><span>PHP</span></div>
-            <a href="https://github.com/jessicachristiana-26/laravel-laragon" target="_blank">View on GitHub →</a>
+            <a href="https://github.com/jessicachristiana-26/laravel-laragon" target="_blank">View on GitHub -></a>
         </div>
 
     </div>
@@ -192,7 +204,7 @@
             <h3>Profile Group Project</h3>
             <p>A simple and clean website made with HTML & CSS during freshman year.</p>
             <div class="tags"><span>CSS</span></div>
-            <a href="https://github.com/jessicachristiana-26/Profile-Group-Project" target="_blank">View on GitHub →</a>
+            <a href="https://github.com/jessicachristiana-26/Profile-Group-Project" target="_blank">View on GitHub -></a>
         </div>
 
     </div>
@@ -202,15 +214,16 @@
 <footer>
     2026 Jessica Christiana
 </footer>
-<!-- Floating Contact Button -->
+
+<!-- FLOATING CONTACT -->
 <div class="floating-contact" onclick="openContact()">
     <i class="fas fa-paper-plane"></i>
 </div>
 
-<!-- Overlay -->
+<!-- CONTACT OVERLAY -->
 <div class="contact-overlay" id="contactOverlay" onclick="closeContact()"></div>
 
-<!-- Contact Modal -->
+<!-- CONTACT MODAL -->
 <div class="contact-modal" id="contactModal">
     
     <div class="modal-header">
@@ -252,33 +265,31 @@
             </div>
         </div>
 
-        <div class="contact-card">
-            <i class="fab fa-github"></i>
-            <div>
-                <small>GitHub</small>
-                <p>
-                    <a href="https://github.com/jessicachristiana-26" target="_blank">
-                        github.com/jessicachristiana-26
-                    </a>
-                </p>
-            </div>
-        </div>
-
-        <div class="contact-card">
-            <i class="fab fa-linkedin"></i>
-            <div>
-                <small>LinkedIn</small>
-                <p>
-                    <a href="https://www.linkedin.com/in/jessica-christiana-8678b6375/" target="_blank">
-                        Jessica Christiana
-                    </a>
-                </p>
-            </div>
-        </div>
+    
 
     </div>
 </div>
 
+<!-- SCRIPT SIDEBAR -->
+<script>
+const sidebar = document.getElementById("sidebar");
+const overlay = document.getElementById("overlay");
+const container = document.querySelector(".container");
+
+function openMenu(){
+    sidebar.classList.add("active");
+    overlay.classList.add("active");
+    container.classList.add("shift");
+}
+
+function closeMenu(){
+    sidebar.classList.remove("active");
+    overlay.classList.remove("active");
+    container.classList.remove("shift");
+}
+</script>
+
+<!-- SCRIPT CONTACT -->
 <script>
 function openContact() {
     document.getElementById("contactModal").classList.add("active");
@@ -290,5 +301,6 @@ function closeContact() {
     document.getElementById("contactOverlay").classList.remove("active");
 }
 </script>
+
 </body>
 </html>

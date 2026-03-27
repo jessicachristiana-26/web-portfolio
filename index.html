@@ -3,28 +3,44 @@
 <head>
     <title>Jessica Christiana</title>
     <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
 <body>
+    <div class="logo-jc">JC</div>
 
-<nav>
-    <div class="logo">JC</div>
+
+<!-- MENU BUTTON -->
+<div class="menu-btn" onclick="openMenu()">
+    <i class="fas fa-bars"></i>
+</div>
+
+<!-- OVERLAY SIDEBAR -->
+<div class="overlay" id="overlay" onclick="closeMenu()"></div>
+
+<!-- SIDEBAR (NO ICON) -->
+<div class="sidebar" id="sidebar">
+    <div class="close-btn" onclick="closeMenu()">&times;</div>
+
     <ul>
         <li><a href="index.html" class="active">Home</a></li>
         <li><a href="about.html">About</a></li>
         <li><a href="projects.html">Projects</a></li>
+        <li><a href="paper.html">Paper</a></li>
         <li><a href="experience.html">Experience</a></li>
         <li><a href="education.html">Education</a></li>
         <li><a href="certificate.html">Certificate</a></li>
         <li><a href="contact.html">Contact</a></li>
     </ul>
-</nav>
+</div>
 
+<!-- CONTENT -->
 <div class="container">
  <div class="hero">
 
     <div class="hero-left">
-        <span class="welcome-badge">Welcome to my portfolio</span>
+       <h1> Welcome to My Portfolio </h1>
         <h1>Jessica Christiana</h1>
     
 <div class="info-card">
@@ -34,9 +50,10 @@
             <small>Name</small>
             <p>Jessica Christiana</p>
         </div>
+        
         <div>
             <small>Role</small>
-            <p>Web Developer</p>
+            <p>Web Developer, Backend Developer, Frontend Developer, Data Analyst, Network Engineer, Cyber Security, UI/UX </p>
         </div>
         <div>
             <small>Focus</small>
@@ -58,19 +75,24 @@
 </div>
 
         <div class="stats">
-            <div class="stat-card">
-                <h2>19</h2>
-                <p>Projects</p>
-            </div>
-            <div class="stat-card">
-                <h2>8</h2>
-                <p>Tech Stack</p>
-            </div>
-            <div class="stat-card">
-                <h2>3+</h2>
-                <p>Years Experience</p>
-            </div>
-        </div>
+    <div class="stat-card">
+        <h2>19</h2>
+        <p>Projects</p>
+    </div>
+    <div class="stat-card">
+        <h2>4</h2>
+        <p>Tech Stack</p>
+    </div>
+    <div class="stat-card">
+        <h2>6</h2>
+        <p>Years Experience</p>
+    </div>
+    <div class="stat-card">
+        <h2>4</h2>
+        <p>Paper</p>
+    </div>
+</div>
+
 
 <div class="social">
     <a href="https://github.com/jessicachristiana-26" 
@@ -94,6 +116,17 @@
             <small>| Jessica Christiana</small>
         </div>
     </a>
+
+    <a href="https://scholar.google.com/citations?user=dSy7S-Uzck8C&hl=en" 
+   class="social-btn scholar" 
+   target="_blank" 
+   rel="noopener noreferrer">
+    <i class="fas fa-graduation-cap"></i>
+    <div class="social-text">
+        <strong>Google Scholar</strong>
+        <small>| Jessica Christiana</small>
+    </div>
+</a> 
 </div>
     </div>
 
@@ -102,21 +135,21 @@
     </div>
 
 </div>
-    </div>
 </div>
 
 <footer>
     2026 Jessica Christiana
 </footer>
-<!-- Floating Contact Button -->
+
+<!-- FLOATING CONTACT -->
 <div class="floating-contact" onclick="openContact()">
     <i class="fas fa-paper-plane"></i>
 </div>
 
-<!-- Overlay -->
+<!-- CONTACT OVERLAY -->
 <div class="contact-overlay" id="contactOverlay" onclick="closeContact()"></div>
 
-<!-- Contact Modal -->
+<!-- CONTACT MODAL -->
 <div class="contact-modal" id="contactModal">
     
     <div class="modal-header">
@@ -158,34 +191,31 @@
             </div>
         </div>
 
-        <div class="contact-card">
-            <i class="fab fa-github"></i>
-            <div>
-                <small>GitHub</small>
-                <p>
-                    <a href="https://github.com/jessicachristiana-26" target="_blank">
-                        github.com/jessicachristiana-26
-                    </a>
-                </p>
-            </div>
-        </div>
-
-        <div class="contact-card">
-            <i class="fab fa-linkedin"></i>
-            <div>
-                <small>LinkedIn</small>
-                <p>
-                    <a href="https://www.linkedin.com/in/jessica-christiana-8678b6375/" target="_blank">
-                        Jessica Christiana
-                    </a>
-                </p>
-            </div>
-        </div>
+    
 
     </div>
 </div>
 
+<!-- SCRIPT -->
 <script>
+/* ===== SIDEBAR ===== */
+const sidebar = document.getElementById("sidebar");
+const overlay = document.getElementById("overlay");
+const container = document.querySelector(".container");
+
+function openMenu(){
+    sidebar.classList.add("active");
+    overlay.classList.add("active");
+    container.classList.add("shift");
+}
+
+function closeMenu(){
+    sidebar.classList.remove("active");
+    overlay.classList.remove("active");
+    container.classList.remove("shift");
+}
+
+/* ===== CONTACT MODAL ===== */
 function openContact() {
     document.getElementById("contactModal").classList.add("active");
     document.getElementById("contactOverlay").classList.add("active");
@@ -196,5 +226,6 @@ function closeContact() {
     document.getElementById("contactOverlay").classList.remove("active");
 }
 </script>
+
 </body>
 </html>

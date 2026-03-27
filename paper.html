@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Education - Jessica</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+      <div class="logo-jc">JC</div>
+
+<!-- MENU BUTTON -->
+<div class="menu-btn" onclick="openMenu()">
+    <i class="fas fa-bars"></i>
+</div>
+
+<!-- OVERLAY SIDEBAR -->
+<div class="overlay" id="overlay" onclick="closeMenu()"></div>
+
+<!-- SIDEBAR -->
+<div class="sidebar" id="sidebar">
+    <div class="close-btn" onclick="closeMenu()">&times;</div>
+
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="paper.html">Paper</a></li>
+        <li><a href="experience.html">Experience</a></li>
+        <li><a href="education.html">Education</a></li>
+        <li><a href="certificate.html">Certificate</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</div>
+
+<div class="container">
+
+<h2 class="section-title fade-up">Paper</h2>
+
+<div class="edu-timeline">
+
+    <!-- Paper 1 -->
+    <div class="edu-item fade-up">
+        <div class="card">
+            <h3>SISTEM DETEKSI BERITA PALSU BERDASARKAN NLP, PEMBELAJARAN MESIN, DAN DSS</h3>
+            <p><strong>2025</strong></p>
+            <p>
+                Research on detecting fake news using Natural Language Processing, Machine Learning, and Decision Support Systems.
+            </p>
+            <a href="https://docs.google.com/document/d/1dhC3G_bT-Jb06v1BYDmIJviXN3Bb4In0etyobnA_roY/edit?usp=sharing" target="_blank">
+                View Paper ->
+            </a>
+        </div>
+    </div>
+
+    <!-- Paper 2 -->
+    <div class="edu-item fade-up">
+        <div class="card">
+            <h3>Dampak Positif dan Negatif Menggunakan Artificial Intelligence di Kampus Jakarta International University</h3>
+            <p><strong>2025</strong></p>
+            <p>
+                Study about the positive and negative impacts of Artificial Intelligence usage in university environments.
+            </p>
+            <a href="https://docs.google.com/document/d/1VRxxgblE9bfhVyxyX_jOmAnB-p5TaT8QB6vRg8z9Lcg/edit?usp=sharing" target="_blank">
+                View Paper ->
+            </a>
+        </div>
+    </div>
+
+    <!-- Paper 3 -->
+    <div class="edu-item fade-up">
+        <div class="card">
+            <h3>Pengembangan Aplikasi Pemesanan Ruang Perpustakaan Menggunakan Framework Flutter</h3>
+            <p><strong>2025</strong></p>
+            <p>
+                Development of a library room booking application using Flutter framework.
+            </p>
+            <a href="https://docs.google.com/document/d/1hoEbKVZXZxQylICSZ7Hr0dn9ULOpDB8qQGKCgyZmzdw/edit?usp=sharing" target="_blank">
+                View Paper ->
+            </a>
+        </div>
+    </div>
+
+    <!-- Paper 4 -->
+    <div class="edu-item fade-up">
+        <div class="card">
+            <h3>Aplikasi Web Text Checker Plagiarisme dengan NLP</h3>
+            <p><strong>2025</strong></p>
+            <p>
+                Web-based plagiarism detection system using Natural Language Processing.
+            </p>
+            <a href="https://docs.google.com/document/d/1fpXq9yxNhzv5Cq6FuboUqOXseHx-fL394nGs_-Kva-A/edit?usp=sharing" target="_blank">
+                View Paper ->
+            </a>
+        </div>
+    </div>
+
+</div>
+
+
+</div>
+  
+
+<footer>
+    2026 Jessica Christiana
+</footer>
+
+<!-- FLOATING CONTACT -->
+<div class="floating-contact" onclick="openContact()">
+    <i class="fas fa-paper-plane"></i>
+</div>
+
+<!-- CONTACT OVERLAY -->
+<div class="contact-overlay" id="contactOverlay" onclick="closeContact()"></div>
+
+<!-- CONTACT MODAL -->
+<div class="contact-modal" id="contactModal">
+    
+    <div class="modal-header">
+        <h3>Information Contact</h3>
+        <span class="close-btn" onclick="closeContact()">&times;</span>
+    </div>
+
+    <div class="modal-content">
+
+        <div class="contact-card">
+            <i class="fas fa-user"></i>
+            <div>
+                <small>Name</small>
+                <p>Jessica Christiana</p>
+            </div>
+        </div>
+
+        <div class="contact-card">
+            <i class="fas fa-envelope"></i>
+            <div>
+                <small>Email</small>
+                <p>
+                    <a href="mailto:jessicachristiana126@gmail.com">
+                        jessicachristiana126@gmail.com
+                    </a>
+                </p>
+            </div>
+        </div>
+
+        <div class="contact-card">
+            <i class="fab fa-whatsapp"></i>
+            <div>
+                <small>WhatsApp</small>
+                <p>
+                    <a href="https://wa.me/6285722267594" target="_blank">
+                        0857 2226 7594
+                    </a>
+                </p>
+            </div>
+        </div>
+
+    
+
+    </div>
+</div>
+
+<!-- SCRIPT SIDEBAR -->
+<script>
+const sidebar = document.getElementById("sidebar");
+const overlay = document.getElementById("overlay");
+const container = document.querySelector(".container");
+
+function openMenu(){
+    sidebar.classList.add("active");
+    overlay.classList.add("active");
+    container.classList.add("shift");
+}
+
+function closeMenu(){
+    sidebar.classList.remove("active");
+    overlay.classList.remove("active");
+    container.classList.remove("shift");
+}
+</script>
+
+<!-- SCRIPT CONTACT -->
+<script>
+function openContact() {
+    document.getElementById("contactModal").classList.add("active");
+    document.getElementById("contactOverlay").classList.add("active");
+}
+
+function closeContact() {
+    document.getElementById("contactModal").classList.remove("active");
+    document.getElementById("contactOverlay").classList.remove("active");
+}
+</script>
+
+</body>
+</html>
